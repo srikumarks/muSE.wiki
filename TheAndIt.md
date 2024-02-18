@@ -85,7 +85,7 @@ T
 ```
 .. this feature will find its way into a future version, 'cos it is intuitive and handy.
 
-**Update**: Although [r454](https://code.google.com/p/muvee-symbolic-expressions/source/detail?r=454) added support for this, it turned out to be too much of a hit on performance. As of [r580](https://code.google.com/p/muvee-symbolic-expressions/source/detail?r=580), recent scope capture in closures needs to be declared explicitly using [with-recent](https://cdn.rawgit.com/srikumarks/muSE/master/api/group__CoreLanguage.html#gae40d359c2c4eba23134b5cc34d2ef2b5).
+**Update**: Although [r454](https://code.google.com/p/muvee-symbolic-expressions/source/detail?r=454) added support for this, it turned out to be too much of a hit on performance. As of [r580](https://code.google.com/p/muvee-symbolic-expressions/source/detail?r=580), recent scope capture in closures needs to be declared explicitly using [with-recent](https://sriku.org/files/muSE/api/group__CoreLanguage.html#gae40d359c2c4eba23134b5cc34d2ef2b5).
 
 ## Laziness ##
 `the` and `it` work well with lazy computations too. Consider the lazy verbose enumeration function `enum/v` below, which prints out its head term every time it is evaluated -
