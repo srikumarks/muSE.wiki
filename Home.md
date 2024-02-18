@@ -14,7 +14,7 @@ muSE - short for 'muvee Symbolic Expressions' - is a Scheme dialect intended for
     * Resumable exceptions
     * Exception handler dispatch using pattern matching bind.
     * Simple cleanup mechanism
-  * Reduce the need for local variables using TheAndIt.
+  * Reduce the need for local variables using [[TheAndIt]].
   * Built-in support for [JSON](https://sriku.org/files/muSE/api/group__PortIO.html#gd279620db34a8d1055531730840159ea).
   * Built-in support for reading/writing [a subset of XML](https://sriku.org/files/muSE/api/group__PortIO.html#g1e609c18047e7fcd3bfb12bf012c5145) .
 
